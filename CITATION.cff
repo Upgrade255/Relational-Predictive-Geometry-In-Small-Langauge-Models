@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software or build upon this research, please cite it."
+title: "Relational Predictive Geometry"
+authors:
+  - family-names: Avery
+    given-names: Steven
+version: 0.1.0
+license: MIT
